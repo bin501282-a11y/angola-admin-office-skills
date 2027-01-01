@@ -1,0 +1,12 @@
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+build/
+
